@@ -1,0 +1,19 @@
+[project]
+name = "a2a-sdk-long-responses"
+version = "0.1.0"
+description = "A toy repo to demonstrate the behavior of different server types and streaming vs polling in the A2A Python SDK."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "a2a-sdk[http-server]==0.3.22",
+    "asyncclick>=8.3.0.7",
+    "httpx>=0.28.1",
+    "uvicorn>=0.40.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["server", "client"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
